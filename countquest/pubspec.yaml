@@ -1,0 +1,33 @@
+name: countquest
+description: A simple Flutter demo that reproduces a title screen like 'Sign Quest'.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  google_fonts: ^6.1.0
+  cupertino_icons: ^1.0.2
+  audioplayers: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/1.png
+    - assets/images/2.png
+    - assets/images/3.png
+    - assets/images/4.png
+    - assets/images/5.png
+    - assets/images/x.png
+    - assets/images/how.png
+    - assets/images/scoreleft.png
+    - assets/images/scoreplacholder.png
+    - assets/images/11-20.png
+    - assets/music/bgm.mp3
+    - assets/music/
